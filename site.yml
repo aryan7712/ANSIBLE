@@ -1,0 +1,9 @@
+---
+- name: Provision and secure Linux server
+  hosts: webservers
+  become: yes
+
+  roles:
+    - common
+    - docker
+    - security
